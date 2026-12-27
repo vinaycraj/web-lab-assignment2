@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Application / Registration Form | Vinay C</title><link rel="stylesheet" href="css/style.css">
+<script src="js/jquery-3.7.1.min.js"></script>
+<script src="js/script.js" defer></script></head><body>
+<header><h1>Vinay C</h1><p>Online Application / Registration Form</p></header>
+<nav><a href="index.html">Registration Form</a></nav>
+<main>
+<section class="card"><h2>Online Application / Registration Form</h2>
+<p class="muted">Web Lab Assignment 2: HTML, CSS, JavaScript, jQuery validation, PHP processing (process.php). On static hosting, JavaScript displays the submitted details. On a PHP host, remove data-static="true" from the form tag so it posts to process.php.</p>
+<form id="registrationForm" action="process.php" method="post" data-static="true" novalidate>
+<label for="fullName">Full Name *</label><input id="fullName" name="fullName" type="text" placeholder="Enter full name"><div class="error" id="nameError"></div>
+<label for="email">Email *</label><input id="email" name="email" type="email" placeholder="name@example.com"><div class="error" id="emailError"></div>
+<label for="phone">Mobile Number *</label><input id="phone" name="phone" type="tel" maxlength="10" placeholder="10-digit mobile number"><div class="error" id="phoneError"></div>
+<label for="dob">Date of Birth *</label><input id="dob" name="dob" type="date"><div class="error" id="dobError"></div>
+<label>Gender *</label><div class="radio-group">
+<label><input type="radio" name="gender" value="Male"> Male</label>
+<label><input type="radio" name="gender" value="Female"> Female</label>
+<label><input type="radio" name="gender" value="Other"> Other</label></div><div class="error" id="genderError"></div>
+<label for="course">Course Applying For *</label><select id="course" name="course">
+<option value="">-- Select Course --</option><option>B.E. Computer Science</option><option>B.E. Information Science</option>
+<option>B.E. Artificial Intelligence</option><option>B.E. Electronics</option><option>Other</option></select><div class="error" id="courseError"></div>
+<label for="address">Address *</label><textarea id="address" name="address" rows="3" placeholder="Enter complete address"></textarea><div class="error" id="addressError"></div>
+<p><button class="btn" type="submit">Submit Application</button>
+<button class="btn secondary" type="reset" id="resetBtn">Reset</button></p>
+</form><div id="result"></div></section>
+</main><footer>Web Lab Assignment 2 | Vinay C | Sambhram Institute of Technology, Bengaluru</footer></body></html>
